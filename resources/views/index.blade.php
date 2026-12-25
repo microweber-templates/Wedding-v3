@@ -42,7 +42,7 @@ description: Home
     </header>
 
     <main>
-        <section class="wd-hero edit" rel="global" style="background-image:url('{{ template_asset('img/hero.jpg') }}')">
+        <section class="wd-hero edit" rel="global" field="wedding_hero" style="background-image:url('{{ template_asset('img/hero.jpg') }}')">
             <div class="wd-hero-copy">
                 <span class="wd-eyebrow">Two hearts, one story</span>
                 <h1>We are getting married</h1>

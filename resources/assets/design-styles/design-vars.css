@@ -8,30 +8,30 @@
    AFTER Base's default design-vars.css (so this template's identity wins) and
    BEFORE the saved colour scheme + live_edit.css (so user/Live-Edit edits win).
 
-   Legacy identity: Jost sans-serif, primary blue #0044de (from _vars.scss),
+   Legacy identity: Jost sans-serif, primary blue #f4a261 (from _vars.scss),
    accent price blue used across the shop (custom.css).
    ============================================================================= */
 :root {
     --mw-font-family-sans-serif: Jost, sans-serif;
-    --mw-primary-color: #0044de;
-    --mw-link-color: #0044de;
-    --mw-link-hover-color: #0055ff;
+    --mw-primary-color: #f4a261;
+    --mw-link-color: #f4a261;
+    --mw-link-hover-color: #e76f51;
     --mw-header-background-color: #ffffff;
     --mw-header-link-color: #212121;
-    --mw-header-link-hover-color: #0044de;
+    --mw-header-link-hover-color: #f4a261;
     --mw-footer-primary-color: #2b2b2b;
     --mw-footer-link-color: #919191;
-    --mw-footer-button-background-color: #0044de;
-    --mw-footer-button-background-hover-color: #0055ff;
+    --mw-footer-button-background-color: #f4a261;
+    --mw-footer-button-background-hover-color: #e76f51;
     --mw-btn-padding-block: 10px;
     --mw-btn-padding-inline: 28px;
-    --mw-btn-background-color: #0044de;
-    --mw-btn-background-hover-color: #0055ff;
-    --mw-btn-border-color: #0044de;
+    --mw-btn-background-color: #f4a261;
+    --mw-btn-background-hover-color: #e76f51;
+    --mw-btn-border-color: #f4a261;
     --mw-btn-secondary-background-color: #212121;
-    --mw-btn-secondary-background-hover-color: #0044de;
+    --mw-btn-secondary-background-hover-color: #f4a261;
     --mw-btn-secondary-border-color: #212121;
-    --mw-btn-outline-background-hover-color: #0044de;
-    --mw-btn-outline-text-color: #0044de;
-    --mw-btn-outline-border-color: #0044de;
+    --mw-btn-outline-background-hover-color: #f4a261;
+    --mw-btn-outline-text-color: #f4a261;
+    --mw-btn-outline-border-color: #f4a261;
 }

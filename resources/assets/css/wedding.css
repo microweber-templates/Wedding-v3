@@ -80,7 +80,7 @@ body.Wedding .wd-header .navigation-holder a {
 }
 
 body.Wedding .wd-header .navigation-holder a:hover {
-    color: #0044de;
+    color: #f4a261;
 }
 
 /* ---- Hero masthead ------------------------------------------------------ */
@@ -211,7 +211,7 @@ body.Wedding .cube-wrapper img {
 
 body.Wedding .shop-products .product .price,
 body.Wedding .shop-inner-page .main-price .price {
-    color: #0044de;
+    color: #f4a261;
     font-weight: 700;
 }
 
@@ -223,14 +223,14 @@ body.Wedding .shop-inner-page .main-price .price-old {
 }
 
 body.Wedding .shop-products .product:hover .image {
-    border: 1px solid #0044de;
+    border: 1px solid #f4a261;
     box-shadow: 0 0 10px rgba(0, 68, 222, 0.4);
 }
 
 body.Wedding .page-section_images__filter .btn-outline-primary:hover {
     color: #fff;
-    background-color: #0055ff;
-    border-color: #0055ff;
+    background-color: #e76f51;
+    border-color: #e76f51;
 }
 
 /* ---- Responsive --------------------------------------------------------- */
