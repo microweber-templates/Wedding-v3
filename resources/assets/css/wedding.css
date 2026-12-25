@@ -1,0 +1,255 @@
+/* =============================================================================
+   Wedding template — identity CSS (scoped under body.Wedding).
+   Ported from the legacy template assets/css/custom.css, plus the standalone
+   masthead / hero / footer chrome this child owns (the parent Base template
+   provides the Bootstrap framework + general styles; only identity lives here).
+   ============================================================================= */
+
+body.Wedding {
+    font-family: Jost, sans-serif;
+    color: #212121;
+}
+
+body.Wedding h1,
+body.Wedding h2,
+body.Wedding h3,
+body.Wedding h4,
+body.Wedding h5,
+body.Wedding h6 {
+    font-family: Jost, sans-serif;
+    font-weight: 600;
+}
+
+/* ---- Masthead header ---------------------------------------------------- */
+body.Wedding .wd-header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background: #ffffff;
+    border-bottom: 1px solid #ececec;
+    box-shadow: 0 2px 14px rgba(33, 33, 33, 0.04);
+}
+
+body.Wedding .wd-header .wd-header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 74px;
+    padding: 10px 0;
+}
+
+body.Wedding .wd-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #212121;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+body.Wedding .wd-brand img {
+    height: 38px;
+    width: auto;
+}
+
+body.Wedding .wd-header .navigation-holder {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+body.Wedding .wd-header .navigation-holder ul {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body.Wedding .wd-header .navigation-holder a {
+    color: #212121;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+body.Wedding .wd-header .navigation-holder a:hover {
+    color: #0044de;
+}
+
+/* ---- Hero masthead ------------------------------------------------------ */
+body.Wedding .wd-hero {
+    position: relative;
+    min-height: 74vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body.Wedding .wd-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 24, 33, 0.25) 0%, rgba(20, 24, 33, 0.55) 100%);
+}
+
+body.Wedding .wd-hero .wd-hero-copy {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    padding: 40px 20px;
+}
+
+body.Wedding .wd-hero .wd-eyebrow {
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 0.4em;
+    font-size: 13px;
+    margin-bottom: 18px;
+    opacity: 0.9;
+}
+
+body.Wedding .wd-hero h1 {
+    font-size: clamp(38px, 6vw, 72px);
+    font-weight: 300;
+    line-height: 1.08;
+    margin: 0 0 18px;
+    color: #ffffff;
+}
+
+body.Wedding .wd-hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 auto 30px;
+    max-width: 560px;
+    opacity: 0.95;
+}
+
+body.Wedding .wd-hero .btn {
+    padding: 12px 34px;
+    font-weight: 600;
+}
+
+/* ---- Footer ------------------------------------------------------------- */
+body.Wedding .wd-footer {
+    background: #141821;
+    color: #c7ccd6;
+    padding: 56px 0 28px;
+}
+
+body.Wedding .wd-footer .wd-brand {
+    color: #ffffff;
+}
+
+body.Wedding .wd-footer a {
+    color: #c7ccd6;
+    text-decoration: none;
+}
+
+body.Wedding .wd-footer a:hover {
+    color: #ffffff;
+}
+
+body.Wedding .wd-footer .wd-socials {
+    display: flex;
+    gap: 14px;
+    margin: 18px 0;
+}
+
+body.Wedding .wd-footer .wd-socials a {
+    font-size: 22px;
+    line-height: 1;
+}
+
+body.Wedding .wd-footer .wd-copy {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    margin-top: 26px;
+    padding-top: 22px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Keep the main content region from collapsing when empty in Live Edit */
+body.Wedding .edit.main-content {
+    min-height: 200px;
+}
+
+/* ---- Legacy custom.css identity (cube wrapper + shop accents) ----------- */
+body.Wedding .cube-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body.Wedding .cube-wrapper img {
+    position: relative;
+    margin: auto;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+}
+
+@media (min-width: 500px) {
+    body.Wedding .cube-wrapper {
+        margin-bottom: 15px;
+    }
+}
+
+body.Wedding .shop-products .product .price,
+body.Wedding .shop-inner-page .main-price .price {
+    color: #0044de;
+    font-weight: 700;
+}
+
+body.Wedding .shop-products .product .price-old,
+body.Wedding .shop-inner-page .main-price .price-old {
+    text-decoration: line-through;
+    color: #b9b9b9;
+    margin-right: 5px;
+}
+
+body.Wedding .shop-products .product:hover .image {
+    border: 1px solid #0044de;
+    box-shadow: 0 0 10px rgba(0, 68, 222, 0.4);
+}
+
+body.Wedding .page-section_images__filter .btn-outline-primary:hover {
+    color: #fff;
+    background-color: #0055ff;
+    border-color: #0055ff;
+}
+
+/* ---- Responsive --------------------------------------------------------- */
+@media (max-width: 767px) {
+    body.Wedding .wd-header .wd-header-inner {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    body.Wedding .wd-header .navigation-holder {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    body.Wedding .wd-header .navigation-holder ul {
+        flex-wrap: wrap;
+    }
+
+    body.Wedding .wd-hero {
+        min-height: 62vh;
+    }
+}

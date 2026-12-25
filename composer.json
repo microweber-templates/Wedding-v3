@@ -1,0 +1,24 @@
+{
+    "name": "microweber-template/wedding",
+    "description": "Wedding — a standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "wedding",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://wedding.sites.microweber.page/",
+        "target-dir": "Wedding"
+    },
+    "license": "MIT"
+}
