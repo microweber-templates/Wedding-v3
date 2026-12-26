@@ -1,27 +1,27 @@
 /* =============================================================================
-   Wedding template — identity CSS (scoped under body.Wedding).
+   Wedding template — identity CSS (scoped under body.wedding).
    Ported from the legacy template assets/css/custom.css, plus the standalone
    masthead / hero / footer chrome this child owns (the parent Base template
    provides the Bootstrap framework + general styles; only identity lives here).
    ============================================================================= */
 
-body.Wedding {
+body.wedding {
     font-family: Jost, sans-serif;
     color: #212121;
 }
 
-body.Wedding h1,
-body.Wedding h2,
-body.Wedding h3,
-body.Wedding h4,
-body.Wedding h5,
-body.Wedding h6 {
+body.wedding h1,
+body.wedding h2,
+body.wedding h3,
+body.wedding h4,
+body.wedding h5,
+body.wedding h6 {
     font-family: Jost, sans-serif;
     font-weight: 600;
 }
 
 /* ---- Masthead header ---------------------------------------------------- */
-body.Wedding .wd-header {
+body.wedding .wd-header {
     position: sticky;
     top: 0;
     z-index: 1030;
@@ -30,7 +30,7 @@ body.Wedding .wd-header {
     box-shadow: 0 2px 14px rgba(33, 33, 33, 0.04);
 }
 
-body.Wedding .wd-header .wd-header-inner {
+body.wedding .wd-header .wd-header-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -39,7 +39,7 @@ body.Wedding .wd-header .wd-header-inner {
     padding: 10px 0;
 }
 
-body.Wedding .wd-brand {
+body.wedding .wd-brand {
     display: inline-flex;
     align-items: center;
     gap: 10px;
@@ -50,18 +50,18 @@ body.Wedding .wd-brand {
     letter-spacing: 0.04em;
 }
 
-body.Wedding .wd-brand img {
+body.wedding .wd-brand img {
     height: 38px;
     width: auto;
 }
 
-body.Wedding .wd-header .navigation-holder {
+body.wedding .wd-header .navigation-holder {
     flex: 1 1 auto;
     display: flex;
     justify-content: flex-end;
 }
 
-body.Wedding .wd-header .navigation-holder ul {
+body.wedding .wd-header .navigation-holder ul {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -70,7 +70,7 @@ body.Wedding .wd-header .navigation-holder ul {
     list-style: none;
 }
 
-body.Wedding .wd-header .navigation-holder a {
+body.wedding .wd-header .navigation-holder a {
     color: #212121;
     text-decoration: none;
     font-weight: 500;
@@ -79,12 +79,12 @@ body.Wedding .wd-header .navigation-holder a {
     transition: color 0.2s ease, background 0.2s ease;
 }
 
-body.Wedding .wd-header .navigation-holder a:hover {
+body.wedding .wd-header .navigation-holder a:hover {
     color: #f4a261;
 }
 
 /* ---- Hero masthead ------------------------------------------------------ */
-body.Wedding .wd-hero {
+body.wedding .wd-hero {
     position: relative;
     min-height: 74vh;
     display: flex;
@@ -97,21 +97,21 @@ body.Wedding .wd-hero {
     background-repeat: no-repeat;
 }
 
-body.Wedding .wd-hero::after {
+body.wedding .wd-hero::after {
     content: "";
     position: absolute;
     inset: 0;
     background: linear-gradient(180deg, rgba(20, 24, 33, 0.25) 0%, rgba(20, 24, 33, 0.55) 100%);
 }
 
-body.Wedding .wd-hero .wd-hero-copy {
+body.wedding .wd-hero .wd-hero-copy {
     position: relative;
     z-index: 2;
     max-width: 760px;
     padding: 40px 20px;
 }
 
-body.Wedding .wd-hero .wd-eyebrow {
+body.wedding .wd-hero .wd-eyebrow {
     display: inline-block;
     text-transform: uppercase;
     letter-spacing: 0.4em;
@@ -120,7 +120,7 @@ body.Wedding .wd-hero .wd-eyebrow {
     opacity: 0.9;
 }
 
-body.Wedding .wd-hero h1 {
+body.wedding .wd-hero h1 {
     font-size: clamp(38px, 6vw, 72px);
     font-weight: 300;
     line-height: 1.08;
@@ -128,7 +128,7 @@ body.Wedding .wd-hero h1 {
     color: #ffffff;
 }
 
-body.Wedding .wd-hero p {
+body.wedding .wd-hero p {
     font-size: 18px;
     line-height: 1.6;
     margin: 0 auto 30px;
@@ -136,43 +136,43 @@ body.Wedding .wd-hero p {
     opacity: 0.95;
 }
 
-body.Wedding .wd-hero .btn {
+body.wedding .wd-hero .btn {
     padding: 12px 34px;
     font-weight: 600;
 }
 
 /* ---- Footer ------------------------------------------------------------- */
-body.Wedding .wd-footer {
+body.wedding .wd-footer {
     background: #141821;
     color: #c7ccd6;
     padding: 56px 0 28px;
 }
 
-body.Wedding .wd-footer .wd-brand {
+body.wedding .wd-footer .wd-brand {
     color: #ffffff;
 }
 
-body.Wedding .wd-footer a {
+body.wedding .wd-footer a {
     color: #c7ccd6;
     text-decoration: none;
 }
 
-body.Wedding .wd-footer a:hover {
+body.wedding .wd-footer a:hover {
     color: #ffffff;
 }
 
-body.Wedding .wd-footer .wd-socials {
+body.wedding .wd-footer .wd-socials {
     display: flex;
     gap: 14px;
     margin: 18px 0;
 }
 
-body.Wedding .wd-footer .wd-socials a {
+body.wedding .wd-footer .wd-socials a {
     font-size: 22px;
     line-height: 1;
 }
 
-body.Wedding .wd-footer .wd-copy {
+body.wedding .wd-footer .wd-copy {
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     margin-top: 26px;
     padding-top: 22px;
@@ -181,12 +181,12 @@ body.Wedding .wd-footer .wd-copy {
 }
 
 /* Keep the main content region from collapsing when empty in Live Edit */
-body.Wedding .edit.main-content {
+body.wedding .edit.main-content {
     min-height: 200px;
 }
 
 /* ---- Legacy custom.css identity (cube wrapper + shop accents) ----------- */
-body.Wedding .cube-wrapper {
+body.wedding .cube-wrapper {
     position: relative;
     overflow: hidden;
     display: flex;
@@ -194,7 +194,7 @@ body.Wedding .cube-wrapper {
     justify-content: center;
 }
 
-body.Wedding .cube-wrapper img {
+body.wedding .cube-wrapper img {
     position: relative;
     margin: auto;
     height: 100% !important;
@@ -204,30 +204,30 @@ body.Wedding .cube-wrapper img {
 }
 
 @media (min-width: 500px) {
-    body.Wedding .cube-wrapper {
+    body.wedding .cube-wrapper {
         margin-bottom: 15px;
     }
 }
 
-body.Wedding .shop-products .product .price,
-body.Wedding .shop-inner-page .main-price .price {
+body.wedding .shop-products .product .price,
+body.wedding .shop-inner-page .main-price .price {
     color: #f4a261;
     font-weight: 700;
 }
 
-body.Wedding .shop-products .product .price-old,
-body.Wedding .shop-inner-page .main-price .price-old {
+body.wedding .shop-products .product .price-old,
+body.wedding .shop-inner-page .main-price .price-old {
     text-decoration: line-through;
     color: #b9b9b9;
     margin-right: 5px;
 }
 
-body.Wedding .shop-products .product:hover .image {
+body.wedding .shop-products .product:hover .image {
     border: 1px solid #f4a261;
     box-shadow: 0 0 10px rgba(0, 68, 222, 0.4);
 }
 
-body.Wedding .page-section_images__filter .btn-outline-primary:hover {
+body.wedding .page-section_images__filter .btn-outline-primary:hover {
     color: #fff;
     background-color: #e76f51;
     border-color: #e76f51;
@@ -235,59 +235,59 @@ body.Wedding .page-section_images__filter .btn-outline-primary:hover {
 
 /* ---- Responsive --------------------------------------------------------- */
 @media (max-width: 767px) {
-    body.Wedding .wd-header .wd-header-inner {
+    body.wedding .wd-header .wd-header-inner {
         flex-wrap: wrap;
         gap: 10px;
     }
 
-    body.Wedding .wd-header .navigation-holder {
+    body.wedding .wd-header .navigation-holder {
         width: 100%;
         justify-content: flex-start;
     }
 
-    body.Wedding .wd-header .navigation-holder ul {
+    body.wedding .wd-header .navigation-holder ul {
         flex-wrap: wrap;
     }
 
-    body.Wedding .wd-hero {
+    body.wedding .wd-hero {
         min-height: 62vh;
     }
 }
 
 /* ===== Demo content sections (authored home) ============================= */
-body.Wedding .wd-section { padding: 90px 0; }
-body.Wedding .wd-section.alt { background: #faf6f2; }
-body.Wedding .wd-sec-head { max-width: 640px; margin: 0 auto 54px; text-align: center; }
-body.Wedding .wd-sec-head .wd-eyebrow { display: inline-block; margin-bottom: 10px; }
-body.Wedding .wd-sec-head h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(28px, 4vw, 42px); color: #2b2b2b; margin: 0 0 14px; }
-body.Wedding .wd-sec-head p { color: #6b6b6b; font-size: 17px; margin: 0; }
+body.wedding .wd-section { padding: 90px 0; }
+body.wedding .wd-section.alt { background: #faf6f2; }
+body.wedding .wd-sec-head { max-width: 640px; margin: 0 auto 54px; text-align: center; }
+body.wedding .wd-sec-head .wd-eyebrow { display: inline-block; margin-bottom: 10px; }
+body.wedding .wd-sec-head h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(28px, 4vw, 42px); color: #2b2b2b; margin: 0 0 14px; }
+body.wedding .wd-sec-head p { color: #6b6b6b; font-size: 17px; margin: 0; }
 
-body.Wedding .wd-feature { text-align: center; padding: 10px; }
-body.Wedding .wd-feature .wd-feat-img { height: 240px; border-radius: 14px; background-size: cover; background-position: center; margin-bottom: 22px; }
-body.Wedding .wd-feature h3 { font-family: Jost, sans-serif; font-weight: 600; font-size: 22px; color: #2b2b2b; margin: 0 0 10px; }
-body.Wedding .wd-feature p { color: #6b6b6b; margin: 0; }
+body.wedding .wd-feature { text-align: center; padding: 10px; }
+body.wedding .wd-feature .wd-feat-img { height: 240px; border-radius: 14px; background-size: cover; background-position: center; margin-bottom: 22px; }
+body.wedding .wd-feature h3 { font-family: Jost, sans-serif; font-weight: 600; font-size: 22px; color: #2b2b2b; margin: 0 0 10px; }
+body.wedding .wd-feature p { color: #6b6b6b; margin: 0; }
 
-body.Wedding .wd-date-band { background: #f4a261; color: #fff; text-align: center; padding: 64px 0; }
-body.Wedding .wd-date-band .wd-eyebrow { color: rgba(255,255,255,.85); }
-body.Wedding .wd-date-band h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(30px, 5vw, 52px); margin: 8px 0 6px; }
-body.Wedding .wd-date-band p { margin: 0; font-size: 18px; opacity: .95; }
+body.wedding .wd-date-band { background: #f4a261; color: #fff; text-align: center; padding: 64px 0; }
+body.wedding .wd-date-band .wd-eyebrow { color: rgba(255,255,255,.85); }
+body.wedding .wd-date-band h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(30px, 5vw, 52px); margin: 8px 0 6px; }
+body.wedding .wd-date-band p { margin: 0; font-size: 18px; opacity: .95; }
 
-body.Wedding .wd-gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-body.Wedding .wd-gallery-grid a { display: block; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; }
-body.Wedding .wd-gallery-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
-body.Wedding .wd-gallery-grid a:hover img { transform: scale(1.06); }
+body.wedding .wd-gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+body.wedding .wd-gallery-grid a { display: block; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; }
+body.wedding .wd-gallery-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+body.wedding .wd-gallery-grid a:hover img { transform: scale(1.06); }
 
-body.Wedding .wd-story-img { border-radius: 16px; width: 100%; height: 100%; min-height: 360px; object-fit: cover; }
-body.Wedding .wd-story-body h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(28px, 4vw, 40px); color: #2b2b2b; margin: 0 0 18px; }
-body.Wedding .wd-story-body p { color: #5f5f5f; font-size: 17px; line-height: 1.75; margin: 0 0 16px; }
+body.wedding .wd-story-img { border-radius: 16px; width: 100%; height: 100%; min-height: 360px; object-fit: cover; }
+body.wedding .wd-story-body h2 { font-family: Jost, sans-serif; font-weight: 600; font-size: clamp(28px, 4vw, 40px); color: #2b2b2b; margin: 0 0 18px; }
+body.wedding .wd-story-body p { color: #5f5f5f; font-size: 17px; line-height: 1.75; margin: 0 0 16px; }
 
-body.Wedding .wd-detail { text-align: center; padding: 34px 22px; border: 1px solid #efe6dd; border-radius: 16px; background: #fff; height: 100%; }
-body.Wedding .wd-detail i { color: #f4a261; font-size: 40px; display: block; margin-bottom: 16px; }
-body.Wedding .wd-detail h3 { font-family: Jost, sans-serif; font-weight: 600; font-size: 20px; color: #2b2b2b; margin: 0 0 8px; }
-body.Wedding .wd-detail p { color: #6b6b6b; margin: 0; }
+body.wedding .wd-detail { text-align: center; padding: 34px 22px; border: 1px solid #efe6dd; border-radius: 16px; background: #fff; height: 100%; }
+body.wedding .wd-detail i { color: #f4a261; font-size: 40px; display: block; margin-bottom: 16px; }
+body.wedding .wd-detail h3 { font-family: Jost, sans-serif; font-weight: 600; font-size: 20px; color: #2b2b2b; margin: 0 0 8px; }
+body.wedding .wd-detail p { color: #6b6b6b; margin: 0; }
 
 @media (max-width: 767px) {
-    body.Wedding .wd-section { padding: 56px 0; }
-    body.Wedding .wd-gallery-grid { grid-template-columns: repeat(2, 1fr); }
-    body.Wedding .wd-story-img { min-height: 260px; margin-bottom: 24px; }
+    body.wedding .wd-section { padding: 56px 0; }
+    body.wedding .wd-gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    body.wedding .wd-story-img { min-height: 260px; margin-bottom: 24px; }
 }

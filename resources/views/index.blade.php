@@ -26,7 +26,7 @@ description: Home
     <link rel="stylesheet" href="{{ template_asset('design-styles/design-vars.css') }}">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
 </head>
-<body class="Wedding">
+<body class="wedding">
     <header class="wd-header">
         <div class="container">
             <div class="wd-header-inner">
